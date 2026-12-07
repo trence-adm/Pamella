@@ -4,5 +4,9 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/anaminese", "destination": "/anamnese", "permanent": false },
+    { "source": "/ficha", "destination": "/anamnese", "permanent": false }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/" }]
 }
